@@ -2,13 +2,14 @@ import os
 from pathlib import Path
 
 TEXT = (
-    "Santal-Style Kitchen Perfume Oil (100 g): jojoba oil 62 g as the base; "
-    "sandalwood accord 13 g, ambroxan 10% solution 8 g, cedarwood oil 5 g, "
-    "leather accord 4 g, iris blend 3 g, papyrus oil 2 g, cardamom oil 2 g, "
-    "violet leaf absolute 1 g. Blend the aromatics into the jojoba, cap "
-    "tightly, and macerate 10 days in a dark cupboard, swirling daily; then "
-    "cure 3 more weeks before bottling. Patch test first: one drop inside "
-    "the elbow, wait 24 hours, and stop if redness or itching appears."
+    "Beginner Santal-Style Perfume Oil, 100 g batch: jojoba oil 60 g "
+    "(dilution base), sandalwood accord 14 g, ambroxan 10% solution 9 g, "
+    "cedarwood oil 6 g, leather accord 4 g, iris blend 3 g, papyrus oil 2 g, "
+    "cardamom oil 1 g, violet leaf 1 g. Stir the oils into the jojoba, seal, "
+    "and macerate 7 days in the dark, shaking once a day; cure 3 weeks, "
+    "sniffing weekly as the edges smooth out. Safety: patch test one drop "
+    "inside your elbow and wait 24 hours - any redness or itch means stop, "
+    "dilute further, and never use on broken skin."
 )
 
 
